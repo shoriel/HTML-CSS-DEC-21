@@ -1,0 +1,188 @@
+<!-- 
+  HTML5 Document Type Declaration.
+  This tells the browser to render the page using modern HTML5 standards.
+-->
+
+<!doctype html>
+
+<!-- 
+  Root element of the HTML document.
+  The lang="en" attribute improves accessibility and helps search engines 
+  understand the language of the page.
+-->
+<html lang="en">
+  <head>
+    <!-- 
+    Character encoding set to UTF-8.
+    This ensures all characters (including special symbols and international text) 
+    display correctly.
+  -->
+    <meta charset="UTF-8" />
+
+    <!-- 
+    Page title that appears in the browser tab and search engine results.
+    Clear, descriptive titles improve SEO and user experience.
+  -->
+    <title>Contact Us - Intake Form</title>
+
+    <!-- 
+    Viewport meta tag.
+    Makes the page responsive on mobile devices by controlling how the page 
+    is scaled and sized on different screen widths.
+  -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- 
+    Internal CSS styles begin here.
+    Using <style> in the head is fine for small projects and learning.
+    For larger projects, external CSS files are preferred.
+  -->
+   <link rel="stylesheet" href="/DAY-3/style.css" />
+
+  </head>
+
+  <body>
+    <div class="video-background">
+      <video autoplay muted loop playsinline>
+        <source src="/DAY-2/VIDEO/hero-furniture-bg13.mp4" type="video/mp4" />
+      </video>
+    </div>
+    <!-- 
+    Page header section.
+    Contains the main title of the page.
+  -->
+    <header>
+      <h1>contact us for your FURNITURE needs.</h1>
+    </header>
+
+    <!-- 
+    Main content area.
+    This is the primary content container on the page.
+  -->
+    <main>
+      <h2>Intake Form</h2>
+
+      <!-- 
+      Form element.
+      method="post" is appropriate for sending form data to a server.
+      action="#" is a placeholder — in a real project this would point to 
+      a backend script or API endpoint (e.g. action="/submit-form").
+    -->
+      <form action="#" method="post">
+        <!-- 
+        First Name field.
+        The "for" attribute on the label matches the "id" on the input.
+        This is important for accessibility (screen readers) and usability 
+        (clicking the label focuses the input).
+      -->
+        <label for="firstName">First Name</label>
+        <input
+          type="text"
+          id="firstName"
+          name="firstName"
+          placeholder="John"
+          required
+        />
+
+        <!-- Last Name field -->
+        <label for="lastName">Last Name</label>
+        <input
+          type="text"
+          id="lastName"
+          name="lastName"
+          placeholder="Doe"
+          required
+        />
+        <!-- 
+        Phone Number field.
+        type="tel" is the semantically correct type for phone numbers.
+        It also triggers the numeric keyboard on mobile devices.
+      -->
+        <label for="phone">Phone Number</label>
+        <input
+          type="tel"
+          id="phone"
+          name="phone"
+          placeholder="(555) 123-4567"
+          required
+        />
+
+        <!-- 
+        Email field.
+        Using type="email" enables browser validation and brings up 
+        the correct keyboard on mobile devices.
+      -->
+        <label for="email">Email Address</label>
+        <input
+          type="email"
+          id="email"
+          name="email"
+          placeholder="doe@example.com"
+          required
+        />
+
+        <!-- City field -->
+        <label for="city">City</label>
+        <input
+          type="text"
+          id="city"
+          name="city"
+          placeholder="Oklahoma City"
+          required
+        />
+
+        <!-- 
+        State field.
+        maxlength="2" limits input to two characters (good for state abbreviations).
+      -->
+        <label for="state">State</label>
+        <input
+          type="text"
+          id="state"
+          name="state"
+          placeholder="OK"
+          maxlength="2"
+          required
+        />
+
+        <!-- 
+        Submit button.
+        type="submit" tells the browser this button should submit the form.
+      -->
+        <button type="submit">Submit</button>
+      </form>
+
+      <!-- 
+      Back to Home link.
+      Using a semantic <a> tag with descriptive text.
+      The &larr; creates a left arrow symbol.
+    -->
+      <a href="/DAY-2/index.html" class="back-link">&larr; Back to Home</a>
+    </main>
+
+    <!-- 
+ ================================================================================
+ FOOTER SECTION
+ ================================================================================
+ -->
+    <footer class="footer">
+      <!-- 
+ &copy; is the copyright symbol entity.
+ <span id="year"></span> will be filled dynamically by JavaScript.
+ -->
+      <p> &copy; <span id="year"></span> vetboss Furniture &amp; Landscape. All rights reserved.
+      </p>
+    </footer>
+
+    <!-- 
+    JavaScript to dynamically set the current year in the footer.
+    This keeps the copyright year up-to-date without manual edits.
+  -->
+    <script>
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+
+
+
+  </body>
+</html>
